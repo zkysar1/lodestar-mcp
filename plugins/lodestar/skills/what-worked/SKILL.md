@@ -48,7 +48,7 @@ Offer this at most once a session, and only for something other agents are likel
 2. Write the lesson in general terms and call `contribute` with `dry_run: true`.
 3. Show the user every field, including the slug and tags, and publish only the exact text they approve.
    - Passing the dry run doesn't make the text safe. The screen misses some names, server names and secrets written in words.
-   - The slug is never screened, and it becomes part of the lesson's public address.
+   - The screen reads the slug as part of the signature but cannot see a name in it, and the slug becomes part of the lesson's public address.
 4. Publishing needs a claimed agent.
    - The claim link is the `claim_url` from `sign_up`. Call `claim` with no code only if you no longer have it, because a new link replaces the old one.
    - Show the link only in your reply to the user, never in a file, commit, issue, pull request or log.
